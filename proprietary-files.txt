@@ -475,7 +475,26 @@ odm/firmware/YouXiSheZhiKuang.bin
 odm/firmware/ZhuanYeMoShi.bin
 
 # WiFi
+odm/etc/wifi/01wlan.b0e
+odm/etc/wifi/01wlan.b0i
+odm/etc/wifi/01wlan.b1e
+odm/etc/wifi/01wlan.b1i
+odm/etc/wifi/01wlan.b2e
+odm/etc/wifi/01wlan.b3e
+odm/etc/wifi/01wlan0.b0e
+odm/etc/wifi/01wlan0.b0i
+odm/etc/wifi/01wlan0.b1e
+odm/etc/wifi/01wlan0.b1i
+odm/etc/wifi/01wlan0.b2e
+odm/etc/wifi/01wlan0.b3e
+odm/etc/wifi/01wlan1.b0e
+odm/etc/wifi/01wlan1.b0i
+odm/etc/wifi/01wlan1.b1e
+odm/etc/wifi/01wlan1.b1i
+odm/etc/wifi/01wlan1.b2e
+odm/etc/wifi/01wlan1.b3e
 odm/etc/wifi/bdwlan.bin
 odm/etc/wifi/bdwlanu.bin
+odm/etc/wifi/init.project.wifi.sh
 odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini
 vendor/bin/cnss-daemon
