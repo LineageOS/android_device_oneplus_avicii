@@ -12,6 +12,7 @@ from extract_utils.fixups_blob import (
 )
 from extract_utils.fixups_lib import (
     lib_fixups,
+    lib_fixups_user_type,
 )
 from extract_utils.main import (
     ExtractUtils,
@@ -28,7 +29,29 @@ namespace_imports = [
     'hardware/oplus',
     'vendor/oneplus/sm7250-common',
     'vendor/qcom/opensource/display',
+    'device/oneplus/sm7250-common',
+    'hardware/qcom-caf/sm8250',
+    'hardware/qcom-caf/wlan',
+    'vendor/qcom/opensource/commonsys-intf/display',
+    'vendor/qcom/opensource/commonsys/display',
+    'vendor/qcom/opensource/dataservices',
 ]
+
+def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
+    return f'{lib}_vendor' if partition in ['odm', 'vendor'] else None
+
+
+lib_fixups: lib_fixups_user_type = {
+    **lib_fixups,
+    (
+        'com.qti.stats.pdlib',
+        'com.qualcomm.qti.dpm.api@1.0',
+        'libmmosal',
+        'vendor.qti.hardware.wifidisplaysession@1.0',
+        'vendor.qti.imsrtpservice@3.0',
+    ): lib_fixup_vendor_suffix,
+}
+
 
 def blob_fixup_nop_call(
     ctx: BlobFixupCtx,
@@ -67,6 +90,9 @@ def blob_fixup_nop_call(
         break
 
 blob_fixups: blob_fixups_user_type = {
+    'vendor/lib64/libril-qc-hal-qmi.so': blob_fixup()
+        .binary_regex_replace(b'/cache/opponvitems/', b'/data/vendor/radio/')
+        .binary_regex_replace(b'/data/opponvitems/([^\x00]*)\x00', b'/data/vendor/ril/\\1\x00\x00'),
     'vendor/etc/libnfc-nci.conf': blob_fixup()
         .regex_replace('NFC_DEBUG_ENABLED=0x01', 'NFC_DEBUG_ENABLED=0x00'),
     'vendor/etc/libnfc-nxp.conf': blob_fixup()
