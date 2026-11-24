@@ -16,7 +16,6 @@ odm/firmware/tfa98xx.cnt
 
 # Camera
 odm/bin/vl53l1_daemon_main
-odm/etc/camera/fb_default
 odm/etc/camera/fwk_config.json
 odm/lib64/camera/components/com.qti.node.remosaic.so;MODULE_SUFFIX=_odm
 odm/lib64/libSonyIMX471RmscLibrary.so
@@ -24,20 +23,11 @@ odm/lib64/libormshalclient.so
 odm/lib64/libvl53l1_daemon.so
 odm/lib64/sensors.hal.tof.so
 vendor/bin/hw/vendor.oplus.hardware.cameraMDM@1.0-service
-vendor/etc/camera/ashdr/ncf_pack.ncf
-vendor/etc/camera/ashdr/ncf_pack_imx471.ncf
-vendor/etc/camera/ashdr/ncf_pack_imx481.ncf
-vendor/etc/camera/ashdr/ncf_pack_imx586.ncf
 vendor/etc/camera/calibrationOutput_uw.bin
-vendor/etc/camera/calibrationOutput_wt.bin
-vendor/etc/camera/darksight/darksight_main.bin
-vendor/etc/camera/darksight/darksight_ultrawide.bin
 vendor/etc/camera/distortion_result.bin
-vendor/etc/camera/distortion_result_front.bin
 vendor/etc/camera/M_Attribute_AG_BMW_1.1.0.model.hardcode
 vendor/etc/init/vendor.oplus.hardware.cameraMDM@1.0-service.rc
 vendor/etc/vintf/manifest/manifest_oplus_cameramdm.xml
-vendor/lib/libc++_shared.so
 vendor/lib64/camera/com.qti.eeprom.truly_cmb433.so
 vendor/lib64/camera/com.qti.sensor.gc2375.so
 vendor/lib64/camera/com.qti.sensor.gc5035.so
@@ -104,10 +94,6 @@ vendor/lib64/camera/components/com.qtistatic.stats.af.so
 vendor/lib64/camera/components/com.qtistatic.stats.awb.so
 vendor/lib64/camera/components/com.qtistatic.stats.pdlib.so
 vendor/lib64/camera/components/libdepthmapwrapper.so
-vendor/lib64/camera/fdconfigpreview.bin
-vendor/lib64/camera/fdconfigpreviewlite.bin
-vendor/lib64/camera/fdconfigvideo.bin
-vendor/lib64/camera/fdconfigvideolite.bin
 vendor/lib64/com.qti.feature2.anchorsync.so
 vendor/lib64/com.qti.feature2.demux.so
 vendor/lib64/com.qti.feature2.frameselect.so
@@ -125,9 +111,7 @@ vendor/lib64/com.qti.feature2.stub.so
 vendor/lib64/com.qti.feature2.swmf.so
 vendor/lib64/hw/camera.qcom.so
 vendor/lib64/hw/com.qti.chi.override.so
-vendor/lib64/libc++_shared.so
 vendor/lib64/libcom.qti.chinodeutils.so
-vendor/lib64/libPolarrRender.so
 vendor/lib64/libarcsoft_beautyshot.so
 vendor/lib64/libarcsoft_beautyshot_4.0.so;FIX_SONAME
 vendor/lib64/libarcsoft_dualcam_bokeh_api.so
@@ -172,20 +156,12 @@ vendor/lib64/libdualcam_video_optical_zoom.so
 vendor/lib64/libdualcamirfusion.arcsoft.so
 vendor/lib64/libipebpsstriping.so
 vendor/lib64/libmidasserviceintf.so
-vendor/lib64/libmmcamera_faceproc.so
-vendor/lib64/libmmcamera_faceproc2.so
-vendor/lib64/libmpbase.so
-vendor/lib64/libnanopb.so
 vendor/lib64/libofflinelog.so
 vendor/lib64/libos.so
 vendor/lib64/libswregistrationalgo.so
 vendor/lib64/libsynx.so
 vendor/lib64/libthreadutils.so
-vendor/lib64/libtriplecam_image_optical_zoom.so
-vendor/lib64/libtriplecam_optical_zoom_control.so
-vendor/lib64/libtriplecam_video_optical_zoom.so
 vendor/lib64/vendor.oplus.hardware.cameraMDM@1.0.so
-vendor/lib64/vendor.oplus.hardware.cammidasservice@1.0.so
 vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so|031dd66a2715ca6f166bb5004c600eb177e76908|f5d9516285727061f7145487613c273d5540f4aa
 
 # Camera firmware
@@ -194,11 +170,9 @@ vendor/firmware/CAMERA_ICP.elf
 # Display calibration data
 odm/etc/samsung1024_ams644vk04_eyeprotect_data.xml
 odm/etc/samsung1024_ams644vk04_srgb_eyeprotect_data.xml
-vendor/etc/qdcm_calib_data_samsung_ams644vk04_fhd_cmd_mode_dsc_dsi_panel.xml
 
 # Face unlock
 my_product/non_overlay/priv-app/OPFaceUnlock/OPFaceUnlock.apk:vendor/etc/faceunlock/resources.zip
-odm/lib64/libstfaceunlockocl.so:vendor/lib64/libstfaceunlockocl.so
 odm/vendor/firmware_mnt/faceapp.b00:vendor/etc/faceunlock/faceapp.b00
 odm/vendor/firmware_mnt/faceapp.b01:vendor/etc/faceunlock/faceapp.b01
 odm/vendor/firmware_mnt/faceapp.b02:vendor/etc/faceunlock/faceapp.b02
@@ -213,24 +187,10 @@ odm/vendor/firmware_mnt/faceapp.mdt:vendor/etc/faceunlock/faceapp.mdt
 odm/lib64/hw/fingerprint.18821_goodix9508_G2_4.default.so
 odm/lib64/hw/fingerprint.18857_goodix9508_G2_4.default.so
 odm/lib64/hw/fingerprint.18865_goodix9558_G3.default.so
-odm/lib64/hw/fingerprint.19805_goodix9638_G6_3.default.so
-odm/lib64/hw/fingerprint.19805_goodix9678_G6_7.default.so
-odm/lib64/hw/fingerprint.19811_goodix9638_G6.default.so
-odm/lib64/hw/fingerprint.20801_goodix9558_G3.default.so
 odm/lib64/hw/fingerprint.20813_goodix9578_G3.default.so
-odm/lib64/hw/fingerprint.20828_goodix9678.default.so
-odm/lib64/hw/fingerprint.goodix9608_G5.default.so
-odm/lib64/hw/fingerprint.goodix9638_G6.default.so
-odm/lib64/libgf_hal_19805_G6_3_oplus.so
-odm/lib64/libgf_hal_19805_G6_7_oplus.so
-odm/lib64/libgf_hal_19811_G6_oplus.so
-odm/lib64/libgf_hal_20828_G6_7_oplus.so
-odm/lib64/libgf_hal_G5_oplus.so
-odm/lib64/libgf_hal_G6_oplus.so
 odm/lib64/libgf_ud_hal_18821_G2_4_oplus.so
 odm/lib64/libgf_ud_hal_18857_G2_4_oplus.so
 odm/lib64/libgf_ud_hal_18865_G3_oplus.so
-odm/lib64/libgf_ud_hal_20801_G3_oplus.so
 odm/lib64/libgf_ud_hal_20813_G3_oplus.so
 odm/vendor/firmware/gfp9558.b00
 odm/vendor/firmware/gfp9558.b01
@@ -243,8 +203,6 @@ odm/vendor/firmware/gfp9558.b07
 odm/vendor/firmware/gfp9558.mdt
 
 # Graphics (Adreno firmware)
-vendor/firmware/a650_gmu.bin
-vendor/firmware/a650_sqe.fw
 vendor/firmware/a620_zap.b00
 vendor/firmware/a620_zap.b01
 vendor/firmware/a620_zap.b02
@@ -252,7 +210,6 @@ vendor/firmware/a620_zap.elf
 vendor/firmware/a620_zap.mdt
 
 # IPA firmware
-vendor/etc/init/ipa_fws.rc
 vendor/firmware/ipa_fws.b00
 vendor/firmware/ipa_fws.b01
 vendor/firmware/ipa_fws.b02
@@ -268,22 +225,22 @@ vendor/firmware/lagoon_ipa_fws.b04
 vendor/firmware/lagoon_ipa_fws.elf
 vendor/firmware/lagoon_ipa_fws.mdt
 
-# Keymaster
-vendor/bin/hw/android.hardware.keymaster@4.0-service-qti
+# Keymaster - pinned inputs from OnePlus Nord CE EB2101 F.64
+vendor/bin/hw/android.hardware.keymaster@4.0-service-qti|61ff67982fef3dd585a92b60a8c645f446e956d9
 vendor/etc/init/android.hardware.keymaster@4.0-service-qti.rc
 
 # NFC
 odm/etc/nfc/libnfc-nci.conf_20801:vendor/etc/libnfc-nci.conf
 odm/etc/nfc/libnfc-nxp.conf_20801:vendor/etc/libnfc-nxp.conf
-odm/lib/libpn553_fw.so:vendor/lib64/libpn553_fw.so
 
-# Sensors
-vendor/lib64/sensors.ssc.so|d04f63e7213d058c3b48269721f939ac815d77da|c68a3f9f6a97a5158a6352d675300d73b3a94269
-
-# Touchscreen firmware
-odm/firmware/tp/20801/FW_GT9886_SAMSUNG_FAE.img
-odm/firmware/tp/20801/FW_GT9886_SAMSUNG.img
-odm/firmware/tp/20801/LIMIT_GT9886_SAMSUNG.img
+# Sensors - pinned inputs from OnePlus Nord CE EB2101 F.64
+vendor/bin/sensors.qti|05be9fddb8fb4fcce053696b8e9cf68aea751747
+vendor/lib64/hw/vendor.qti.hardware.sensorscalibrate@1.0-impl.so|c19bbd328ae8cbe320a96c08a0957c286e70a856
+vendor/lib64/libsensorcal.so|a28d69be32a70277bddd540e8c2ad382d7dd1aae
+vendor/lib64/libsnsapi.so|ea1bf97376114fe09cc50a4e2f20ea5daaebea2b
+vendor/lib64/libsnsdiaglog.so|510e684a33913b4f3a94068a697c83d8760d87c0
+vendor/lib64/libssc.so|92c5323689885f4f3c2e40741ffaec3da3c716ee
+vendor/lib64/sensors.ssc.so|864c8fa187fea8b0c3f85d4e5993e1fdabb8d17f|c5eb899d112f714bac36f6964770b2f364f902bf
 
 # Vibrator firmware
 odm/firmware/20ms_RTP.bin
@@ -470,3 +427,227 @@ odm/firmware/XuanZhongYouXi.bin
 odm/firmware/YeJianMoShiDaZi.bin
 odm/firmware/YouXiSheZhiKuang.bin
 odm/firmware/ZhuanYeMoShi.bin
+
+# Charger
+vendor/bin/init.qti.chg_policy.sh
+
+# Display (SDM) - pinned inputs from OnePlus Nord CE EB2101 F.64
+vendor/lib64/libsdm-diag.so|57e8b57e52b98a0a151434414756fcf91147a511
+
+# DRM - pinned inputs from OnePlus Nord CE EB2101 F.64
+vendor/bin/qseecomd|2cf72a0f1a51e7de1e80baee764e20232a4b1535
+vendor/lib64/libGPreqcancel.so|b9efbc8623981e1249ad0a0f8964b2b655d2b334
+vendor/lib64/libdrmfs.so|fbc5822ec1add82eed173b5c35646656a801988c
+vendor/lib64/libdrmtime.so|47c8d24de305a2979d17c547adf419344a55e713
+vendor/lib64/libssd.so|cec38661af5bdb17c38d8a91a8a04c7efc9570bd
+
+# QMI
+system/etc/permissions/privapp-permissions-qti.xml
+vendor/bin/qmipriod
+vendor/lib/libdiag.so
+vendor/lib/libdsi_netctrl.so
+vendor/lib/libdsutils.so
+vendor/lib/libqcmaputils.so
+vendor/lib/libqdi.so
+vendor/lib/libqdp.so
+vendor/lib/libqmi.so
+vendor/lib/libqmi_cci.so
+vendor/lib/libqmi_client_helper.so
+vendor/lib/libqmi_client_qmux.so
+vendor/lib/libqmi_csi.so
+vendor/lib/libqmi_legacy.so
+vendor/lib/libqmiservices.so
+vendor/lib64/libdiag.so
+vendor/lib64/libdsi_netctrl.so
+vendor/lib64/libdsutils.so
+vendor/lib64/libqcmaputils.so
+vendor/lib64/libqdi.so
+vendor/lib64/libqdp.so
+vendor/lib64/libqmi.so
+vendor/lib64/libqmi_cci.so
+vendor/lib64/libqmi_client_helper.so
+vendor/lib64/libqmi_client_qmux.so
+vendor/lib64/libqmi_csi.so
+vendor/lib64/libqmi_legacy.so
+vendor/lib64/libqmiservices.so
+
+# RIL
+odm/lib64/vendor.oplus.hardware.appradio@1.0.so
+odm/lib64/vendor.oplus.hardware.radio@1.0.so
+system_ext/app/QtiTelephonyService/QtiTelephonyService.apk
+system_ext/framework/qcrilhook.jar
+system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk
+vendor/app/IWlanService/IWlanService.apk
+vendor/bin/adpl
+vendor/bin/hw/qcrild
+vendor/bin/init.mdm.sh
+vendor/bin/ks
+vendor/bin/netmgrd
+vendor/bin/pd-mapper
+vendor/bin/port-bridge
+vendor/bin/qti
+vendor/bin/rmt_storage
+vendor/bin/shsusrd
+vendor/bin/ssgtzd
+vendor/bin/tftp_server
+vendor/etc/data/dsi_config.xml
+vendor/etc/data/netmgr_config.xml
+vendor/etc/init/netmgrd.rc
+vendor/etc/init/shsusrd.rc
+vendor/etc/init/ssgtzd.rc
+vendor/etc/ssg/ta_config.json
+vendor/lib/libconfigdb.so
+vendor/lib/libnetmgr.so
+vendor/lib64/deviceInfoServiceModule.so
+vendor/lib64/libconfigdb.so
+vendor/lib64/liblqe.so
+vendor/lib64/libnetmgr.so
+vendor/lib64/libnetmgr_common.so
+vendor/lib64/libnetmgr_nr_fusion.so
+vendor/lib64/libnetmgr_rmnet_ext.so
+vendor/lib64/libnlnetmgr.so
+vendor/lib64/libpdmapper.so
+vendor/lib64/libpdnotifier.so
+vendor/lib64/libqcrilFramework.so
+vendor/lib64/libqcrildatactl.so
+vendor/lib64/libril-qc-hal-qmi.so|ba9369e2ff832afe6242b3eafd20d053088908e7|1cced390d19235ef8ae68ced3859f2b4677369e3
+vendor/lib64/libril-qc-logger.so
+vendor/lib64/libril-qcril-hook-oem.so
+vendor/lib64/libsettings.so
+vendor/lib64/qtibus.so
+vendor/lib64/vendor.qti.hardware.radio.qtiradio@2.0.so
+vendor/lib64/vendor.qti.hardware.radio.qtiradio@2.1.so
+vendor/lib64/vendor.qti.hardware.radio.qtiradio@2.2.so
+vendor/lib64/vendor.qti.hardware.radio.qtiradio@2.3.so
+vendor/lib64/vendor.qti.hardware.radio.qtiradio@2.4.so
+vendor/lib64/vendor.qti.hardware.radio.qtiradio@2.5.so
+vendor/radio/qcril_database/qcril.db
+
+# Sensor Configs
+odm/etc/sensor/sensor_config.json
+vendor/etc/sensors/config/lito_bmi260_0.json
+vendor/etc/sensors/config/sns_amd.json
+vendor/etc/sensors/config/sns_amd_sw_disabled.json
+vendor/etc/sensors/config/sns_amd_sw_enabled.json
+vendor/etc/sensors/config/sns_aont.json
+vendor/etc/sensors/config/sns_basic_gestures.json
+vendor/etc/sensors/config/sns_bring_to_ear.json
+vendor/etc/sensors/config/sns_ccd.json
+vendor/etc/sensors/config/sns_ccd_v2_walk.json
+vendor/etc/sensors/config/sns_ccd_v3_1_walk.json
+vendor/etc/sensors/config/sns_ccd_v3_walk.json
+vendor/etc/sensors/config/sns_cm.json
+vendor/etc/sensors/config/sns_dae.json
+vendor/etc/sensors/config/sns_device_orient.json
+vendor/etc/sensors/config/sns_diag_filter.json
+vendor/etc/sensors/config/sns_distance_bound.json
+vendor/etc/sensors/config/sns_dpc.json
+vendor/etc/sensors/config/sns_facing.json
+vendor/etc/sensors/config/sns_fmv.json
+vendor/etc/sensors/config/sns_fmv_legacy.json
+vendor/etc/sensors/config/sns_geomag_rv.json
+vendor/etc/sensors/config/sns_gyro_cal.json
+vendor/etc/sensors/config/sns_heart_rate.json
+vendor/etc/sensors/config/sns_mag_cal.json
+vendor/etc/sensors/config/sns_multishake.json
+vendor/etc/sensors/config/sns_pedometer.json
+vendor/etc/sensors/config/sns_rmd.json
+vendor/etc/sensors/config/sns_rotv.json
+vendor/etc/sensors/config/sns_smd.json
+vendor/etc/sensors/config/sns_tilt.json
+vendor/etc/sensors/config/sns_tilt_sw_disabled.json
+vendor/etc/sensors/config/sns_tilt_sw_enabled.json
+vendor/etc/sensors/config/sns_tilt_to_wake.json
+vendor/etc/sensors/config/sns_wrist_pedo.json
+vendor/etc/sensors/sns_reg_config
+
+# Thermal engine
+vendor/bin/thermal-engine
+vendor/etc/init/init_thermal-engine.rc
+
+# WiFi
+odm/etc/wifi/bdwlan.bin
+odm/etc/wifi/bdwlanu.bin
+odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini
+vendor/bin/cnss-daemon
+
+# ANT+
+vendor/lib64/hw/com.dsi.ant@1.0-impl.so
+
+# Audio
+vendor/lib/hw/audio.primary.lito.so|61a5cfa8877a6d45dab29e588dacf5015d4bd795
+
+# Audio libraries
+vendor/lib/libacdb-fts.so
+vendor/lib/libacdbloader.so|3c62cf1c9ee4aa23e21b00d17ee7c65a111d6342
+vendor/lib/libacdbrtac.so|21458e62ead53293871a0c1cc90e60a051dfefca
+vendor/lib/libadiertac.so
+vendor/lib/libaudcal.so|af21580b7c71f85065ec2293dd3ba4c4b43c7d51
+
+# Bluetooth
+vendor/lib/hw/android.hardware.bluetooth@1.0-impl-qti.so|66dca9fef4e7ccfd37efb85c2d02077db80e27b1
+vendor/lib64/hw/android.hardware.bluetooth@1.0-impl-qti.so|610a4d2e00ce5799f1a3325a5fad8f0d57c3355a
+
+# Bluetooth (A2DP)
+vendor/lib/hw/vendor.qti.hardware.bluetooth_sar@1.1-impl.so
+vendor/lib/hw/vendor.qti.hardware.btconfigstore@1.0-impl.so|de18f44f36a89f8fb8c8b6f5d2e0bff73acaabea
+vendor/lib/hw/vendor.qti.hardware.btconfigstore@2.0-impl.so|b2d984f5f0ed37f70b63a22d4d351d38b5c5e372
+vendor/lib64/hw/vendor.qti.hardware.bluetooth_sar@1.1-impl.so
+vendor/lib64/hw/vendor.qti.hardware.btconfigstore@1.0-impl.so|473f93f5d500186121d4b844b388a83e1e22297d
+vendor/lib64/hw/vendor.qti.hardware.btconfigstore@2.0-impl.so|91fc2e9d2560ff260e83f044d0dd05ab50dfa9ad
+
+# CNE
+vendor/bin/cnd|1b3ccfc62d6c65134f5496999f51b2381c0a64ca
+vendor/bin/mutualex|0e37827f5ef0182011c140173a3a88d93507bc82
+vendor/lib/libxml.so|d4391ef2dc148a57342cd28436db8475b415ef54
+vendor/lib64/libcne.so|4e2aea85770736bb66ea12790e9934f65db00b9b
+vendor/lib64/libcneapiclient.so|b1f234cad64023ed6a5ae880f8148ef6445252b7
+vendor/lib64/libwms.so|331a67fc7f906a6413e7d4902f7f0733193353a4
+vendor/lib64/libwqe.so|3e82dce66d845138f9d4b47b76b086188050f451
+vendor/lib64/libxml.so|0718cc38e9abdaa0e5db9ba51fe80383464eba9c
+
+# DPM
+vendor/bin/dpmQmiMgr|df41c54776abef6edb12b1cd6d250abf5ea6c0a5
+
+# GNSS
+vendor/bin/lowi-server|bd90f2aa61d5d5d6769eb74947787d517cd21e8a
+vendor/bin/slim_daemon|2c608518879f1e294f26d40a7f18faffa4ba391d
+vendor/bin/xtra-daemon|8025436248e48de24283a9d33cef58132223fac3
+vendor/bin/xtwifi-client|660794f403b4d73759b496c90cac54486ed92bfc
+vendor/lib64/hw/vendor.qti.gnss@4.0-impl.so|b7765e68a29e36cfa76fdab2777352765504a6f5
+vendor/lib64/libgdtap.so|500675e4bee26627cda1f1cc87b8a6838f65b7a7
+vendor/lib64/libizat_core.so|12d27e0a174453374d723991140dffb66dbe8526
+vendor/lib64/libjnihelper.so|3070cc2164619a58684b6f4061c3318e135cc3f1
+vendor/lib64/liblbs_core.so|fd3504917e83da2455d42ff49261df121a2742a6
+vendor/lib64/libloc_api_v02.so|dd6e95964b34b94255b5d9632ac27afb5521a9cb
+vendor/lib64/liblocationservice.so|20ccf04173c5cc661704a3d6f7a3bd9794b04339
+vendor/lib64/liblocationservice_glue.so|fb85f42f1849bb9adad350986c7de13e999dd0f9
+vendor/lib64/libslimclient.so|f55787e99718fa135f0f14c83ba160331146d37e
+vendor/lib64/libxtadapter.so|b46b0ad003e9738e7ee9d6e51722f63505c47323
+vendor/lib64/libxtwifi_server_protocol_uri_v3.so|7fdac704f7c923b09dd3b658e6699c4ef2452cb8
+
+# IMS
+vendor/bin/ims_rtp_daemon|2b5a44b65530ac9d47d79ddd0887ff37467ec2ba
+vendor/bin/imsdatadaemon|f56a0ac48f8c8546e1219413adc44cbba5fc4efd
+vendor/bin/imsqmidaemon|3b261b082429e9faea0932f6ea28bd436d4091a9
+vendor/lib64/lib-imscmservice.so|14c601a9ccaf91826400fc4aac90b70106074c8e
+vendor/lib64/lib-imsdpl.so|a27a72700f6bf0dec136b5c2b34fef79e978b7b8
+vendor/lib64/lib-imsqimf.so|fb810b10d84476265eed662ea7e36a87f7d40f64
+vendor/lib64/lib-imsrcs-v2.so|3bca7b20cf07298b74540c9dd8e692f4589a9c95
+vendor/lib64/lib-imsrcsbaseimpl.so|0416f706322f230dea4deaaccd03f688f9a6a41d
+vendor/lib64/lib-imsvtcore.so|cbb87b48e673bf07dfeeee20acf802c74bc6aa8e
+vendor/lib64/lib-imsxml.so|bf8ec37309f7cf578029b8bfe2b65ccbb9f5fcbe
+vendor/lib64/lib-rcsconfig.so|fc41c399455deb9638efc3b62493e60a8eb01b8b
+vendor/lib64/lib-rtpcommon.so|ab95974fc6f87524b940d4727dbbfaf1c6162fdc
+vendor/lib64/lib-rtpcore.so|161e73bb0b6a78b12840d23c87a16593d9ec2814
+vendor/lib64/lib-rtpsl.so|c6a7968eeee0397400357b35fff61682a9d5b34b
+vendor/lib64/lib-siputility.so|e83f17dc7fae85573034cdb43dde4d69956a2b51
+vendor/lib64/lib-uceservice.so|38442d8abb27e3eb48c176c3363cde615eaee8d8
+vendor/lib64/librcc.so|396bc0175583dca5a1fd1c4c5b78ae812ff3e415
+vendor/lib64/vendor.qti.imsrtpservice@3.0-service-Impl.so|eb2d3c9ea47525ff65fe0fcc93850b3a3f99f9dd
+
+# Peripheral manager
+vendor/bin/pm-service|f76c76c66b26d88fedae1b504b394fc4bf04c1e9
+
+# Time services
+vendor/bin/time_daemon|5ac6b1af3c41eecad1e522df8e272db5fab86523
