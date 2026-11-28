@@ -29,11 +29,9 @@ vendor/etc/camera/ashdr/ncf_pack_imx471.ncf
 vendor/etc/camera/ashdr/ncf_pack_imx481.ncf
 vendor/etc/camera/ashdr/ncf_pack_imx586.ncf
 vendor/etc/camera/calibrationOutput_uw.bin
-vendor/etc/camera/calibrationOutput_wt.bin
 vendor/etc/camera/darksight/darksight_main.bin
 vendor/etc/camera/darksight/darksight_ultrawide.bin
 vendor/etc/camera/distortion_result.bin
-vendor/etc/camera/distortion_result_front.bin
 vendor/etc/camera/M_Attribute_AG_BMW_1.1.0.model.hardcode
 vendor/etc/init/vendor.oplus.hardware.cameraMDM@1.0-service.rc
 vendor/etc/vintf/manifest/manifest_oplus_cameramdm.xml
@@ -104,10 +102,6 @@ vendor/lib64/camera/components/com.qtistatic.stats.af.so
 vendor/lib64/camera/components/com.qtistatic.stats.awb.so
 vendor/lib64/camera/components/com.qtistatic.stats.pdlib.so
 vendor/lib64/camera/components/libdepthmapwrapper.so
-vendor/lib64/camera/fdconfigpreview.bin
-vendor/lib64/camera/fdconfigpreviewlite.bin
-vendor/lib64/camera/fdconfigvideo.bin
-vendor/lib64/camera/fdconfigvideolite.bin
 vendor/lib64/com.qti.feature2.anchorsync.so
 vendor/lib64/com.qti.feature2.demux.so
 vendor/lib64/com.qti.feature2.frameselect.so
@@ -127,7 +121,6 @@ vendor/lib64/hw/camera.qcom.so
 vendor/lib64/hw/com.qti.chi.override.so
 vendor/lib64/libc++_shared.so
 vendor/lib64/libcom.qti.chinodeutils.so
-vendor/lib64/libPolarrRender.so
 vendor/lib64/libarcsoft_beautyshot.so
 vendor/lib64/libarcsoft_beautyshot_4.0.so;FIX_SONAME
 vendor/lib64/libarcsoft_dualcam_bokeh_api.so
@@ -174,7 +167,6 @@ vendor/lib64/libipebpsstriping.so
 vendor/lib64/libmidasserviceintf.so
 vendor/lib64/libmmcamera_faceproc.so
 vendor/lib64/libmmcamera_faceproc2.so
-vendor/lib64/libmpbase.so
 vendor/lib64/libnanopb.so
 vendor/lib64/libofflinelog.so
 vendor/lib64/libos.so
@@ -182,10 +174,7 @@ vendor/lib64/libswregistrationalgo.so
 vendor/lib64/libsynx.so
 vendor/lib64/libthreadutils.so
 vendor/lib64/libtriplecam_image_optical_zoom.so
-vendor/lib64/libtriplecam_optical_zoom_control.so
-vendor/lib64/libtriplecam_video_optical_zoom.so
 vendor/lib64/vendor.oplus.hardware.cameraMDM@1.0.so
-vendor/lib64/vendor.oplus.hardware.cammidasservice@1.0.so
 vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so|031dd66a2715ca6f166bb5004c600eb177e76908|f5d9516285727061f7145487613c273d5540f4aa
 
 # Camera firmware
@@ -198,7 +187,6 @@ vendor/etc/qdcm_calib_data_samsung_ams644vk04_fhd_cmd_mode_dsc_dsi_panel.xml
 
 # Face unlock
 my_product/non_overlay/priv-app/OPFaceUnlock/OPFaceUnlock.apk:vendor/etc/faceunlock/resources.zip
-odm/lib64/libstfaceunlockocl.so:vendor/lib64/libstfaceunlockocl.so
 odm/vendor/firmware_mnt/faceapp.b00:vendor/etc/faceunlock/faceapp.b00
 odm/vendor/firmware_mnt/faceapp.b01:vendor/etc/faceunlock/faceapp.b01
 odm/vendor/firmware_mnt/faceapp.b02:vendor/etc/faceunlock/faceapp.b02
@@ -252,7 +240,6 @@ vendor/firmware/a620_zap.elf
 vendor/firmware/a620_zap.mdt
 
 # IPA firmware
-vendor/etc/init/ipa_fws.rc
 vendor/firmware/ipa_fws.b00
 vendor/firmware/ipa_fws.b01
 vendor/firmware/ipa_fws.b02
@@ -280,7 +267,6 @@ odm/lib/libpn553_fw.so:vendor/lib64/libpn553_fw.so
 # Sensors
 vendor/lib64/sensors.ssc.so|d04f63e7213d058c3b48269721f939ac815d77da|c68a3f9f6a97a5158a6352d675300d73b3a94269
 
-# Touchscreen firmware
 odm/firmware/tp/20801/FW_GT9886_SAMSUNG_FAE.img
 odm/firmware/tp/20801/FW_GT9886_SAMSUNG.img
 odm/firmware/tp/20801/LIMIT_GT9886_SAMSUNG.img
