@@ -187,28 +187,8 @@ odm/vendor/firmware_mnt/faceapp.b07:vendor/etc/faceunlock/faceapp.b07
 odm/vendor/firmware_mnt/faceapp.mdt:vendor/etc/faceunlock/faceapp.mdt
 
 # Fingerprint
-odm/lib64/hw/fingerprint.18821_goodix9508_G2_4.default.so
-odm/lib64/hw/fingerprint.18857_goodix9508_G2_4.default.so
-odm/lib64/hw/fingerprint.18865_goodix9558_G3.default.so
-odm/lib64/hw/fingerprint.19805_goodix9638_G6_3.default.so
-odm/lib64/hw/fingerprint.19805_goodix9678_G6_7.default.so
-odm/lib64/hw/fingerprint.19811_goodix9638_G6.default.so
 odm/lib64/hw/fingerprint.20801_goodix9558_G3.default.so
-odm/lib64/hw/fingerprint.20813_goodix9578_G3.default.so
-odm/lib64/hw/fingerprint.20828_goodix9678.default.so
-odm/lib64/hw/fingerprint.goodix9608_G5.default.so
-odm/lib64/hw/fingerprint.goodix9638_G6.default.so
-odm/lib64/libgf_hal_19805_G6_3_oplus.so
-odm/lib64/libgf_hal_19805_G6_7_oplus.so
-odm/lib64/libgf_hal_19811_G6_oplus.so
-odm/lib64/libgf_hal_20828_G6_7_oplus.so
-odm/lib64/libgf_hal_G5_oplus.so
-odm/lib64/libgf_hal_G6_oplus.so
-odm/lib64/libgf_ud_hal_18821_G2_4_oplus.so
-odm/lib64/libgf_ud_hal_18857_G2_4_oplus.so
-odm/lib64/libgf_ud_hal_18865_G3_oplus.so
 odm/lib64/libgf_ud_hal_20801_G3_oplus.so
-odm/lib64/libgf_ud_hal_20813_G3_oplus.so
 odm/vendor/firmware/gfp9558.b00
 odm/vendor/firmware/gfp9558.b01
 odm/vendor/firmware/gfp9558.b02
@@ -259,7 +239,6 @@ vendor/lib64/sensors.ssc.so|d04f63e7213d058c3b48269721f939ac815d77da|c68a3f9f6a9
 odm/firmware/tp/20801/FW_GT9886_SAMSUNG_FAE.img
 odm/firmware/tp/20801/FW_GT9886_SAMSUNG.img
 odm/firmware/tp/20801/LIMIT_GT9886_SAMSUNG.img
-# Touchscreen firmware
 
 # Vibrator firmware
 odm/firmware/20ms_RTP.bin
