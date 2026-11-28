@@ -19,7 +19,6 @@ odm/bin/vl53l1_daemon_main
 odm/etc/camera/fwk_config.json
 odm/lib64/camera/components/com.qti.node.remosaic.so;MODULE_SUFFIX=_odm
 odm/lib64/libSonyIMX471RmscLibrary.so
-odm/lib64/libormshalclient.so
 odm/lib64/libvl53l1_daemon.so
 odm/lib64/sensors.hal.tof.so
 vendor/bin/hw/vendor.oplus.hardware.cameraMDM@1.0-service
