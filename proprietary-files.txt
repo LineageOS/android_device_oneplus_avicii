@@ -34,7 +34,6 @@ vendor/etc/camera/distortion_result.bin
 vendor/etc/camera/M_Attribute_AG_BMW_1.1.0.model.hardcode
 vendor/etc/init/vendor.oplus.hardware.cameraMDM@1.0-service.rc
 vendor/etc/vintf/manifest/manifest_oplus_cameramdm.xml
-vendor/lib/libc++_shared.so
 vendor/lib64/camera/com.qti.eeprom.truly_cmb433.so
 vendor/lib64/camera/com.qti.sensor.gc2375.so
 vendor/lib64/camera/com.qti.sensor.gc5035.so
