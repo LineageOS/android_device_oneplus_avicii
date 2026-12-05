@@ -470,3 +470,9 @@ odm/firmware/XuanZhongYouXi.bin
 odm/firmware/YeJianMoShiDaZi.bin
 odm/firmware/YouXiSheZhiKuang.bin
 odm/firmware/ZhuanYeMoShi.bin
+
+# WiFi
+odm/etc/wifi/bdwlan.bin
+odm/etc/wifi/bdwlanu.bin
+odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini
+vendor/bin/cnss-daemon

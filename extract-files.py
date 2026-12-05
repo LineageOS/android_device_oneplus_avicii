@@ -26,6 +26,7 @@ from extract_utils.utils import (
 
 namespace_imports = [
     'hardware/oplus',
+    'hardware/qcom-caf/wlan',
     'vendor/oneplus/sm7250-common',
     'vendor/qcom/opensource/display',
 ]
